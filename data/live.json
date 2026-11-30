@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-11-29T23:59:58+08:00",
+  "checkedAt": "2026-11-30T10:30:42+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.8548,
@@ -8,7 +8,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=TLZ64",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -114,7 +114,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=PIZC5",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -225,8 +225,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-11-03",
@@ -316,13 +316,13 @@
       "dividendStatus": "found"
     },
     "LU2347655073": {
-      "nav": 69.09,
-      "navDate": "2026-11-25",
-      "navSource": "集保境外基金公開資料",
-      "navSourceUrl": "",
+      "nav": 69.93,
+      "navDate": "2026-11-27",
+      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
+      "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=JFZN3",
       "navStatus": "found",
-      "navDelayedDays": 4,
-      "navMessage": "淨值已落後 4 天，請核對基金公司",
+      "navDelayedDays": 3,
+      "navMessage": "",
       "dividends": [
         {
           "exDate": "2026-11-10",
@@ -427,7 +427,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=TLZF9",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -512,11 +512,11 @@
     "TW000T0759D2": {
       "nav": 7.73,
       "navDate": "2026-11-26",
-      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
-      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACCP138",
+      "navSource": "投信投顧公會境內基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-10-01",
@@ -570,8 +570,8 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACTI71",
       "navStatus": "found",
-      "navDelayedDays": 4,
-      "navMessage": "淨值已落後 4 天，請核對基金公司",
+      "navDelayedDays": 5,
+      "navMessage": "淨值已落後 5 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-10-30",
@@ -624,7 +624,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=ALBT8",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -725,10 +725,10 @@
       "dividendStatus": "found"
     },
     "LU1900986214": {
-      "nav": 127.182,
-      "navDate": "2026-11-26",
-      "navSource": "集保境外基金公開資料",
-      "navSourceUrl": "",
+      "nav": 128.307,
+      "navDate": "2026-11-27",
+      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
+      "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=PYZW3",
       "navStatus": "found",
       "navDelayedDays": 3,
       "navMessage": "",
@@ -977,7 +977,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=FTZA67",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -1186,8 +1186,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-11-02",
@@ -1286,12 +1286,12 @@
     "overseas_dividends": {
       "ok": true,
       "message": "",
-      "rows": 8437
+      "rows": 8433
     },
     "local_nav": {
       "ok": true,
       "message": "",
-      "rows": 37
+      "rows": 1749
     },
     "local_dividends": {
       "ok": true,
@@ -1322,32 +1322,32 @@
     },
     "LU2347655073": {
       "ok": true,
-      "navDate": "2026-11-25",
+      "navDate": "2026-11-27",
       "url": "https://m.moneydj.com/b1.aspx?a=JFZN3",
       "checks": [
         {
           "ok": true,
           "url": "https://m.moneydj.com/b1.aspx?a=JFZN3",
-          "nav": 69.09,
-          "navDate": "2026-11-25"
+          "nav": 69.93,
+          "navDate": "2026-11-27"
         },
         {
           "ok": true,
           "url": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
-          "nav": 69.09,
-          "navDate": "2026-11-25"
+          "nav": 69.93,
+          "navDate": "2026-11-27"
         },
         {
           "ok": true,
           "url": "https://newfund.tw.dbs.com/mobile/b1.aspx?a=JFZN3",
-          "nav": 69.09,
-          "navDate": "2026-11-25"
+          "nav": 69.93,
+          "navDate": "2026-11-27"
         },
         {
           "ok": true,
           "url": "https://fund.hncb.com.tw/w/wb/wb02.djhtm?a=JFZN3-01I3",
-          "nav": 69.09,
-          "navDate": "2026-11-25"
+          "nav": 69.93,
+          "navDate": "2026-11-27"
         }
       ]
     },
@@ -1373,7 +1373,7 @@
     },
     "LU1900986214": {
       "ok": true,
-      "navDate": "2026-11-26",
+      "navDate": "2026-11-27",
       "url": "https://m.moneydj.com/b1.aspx?a=PYZW3"
     },
     "LU3047255321": {
