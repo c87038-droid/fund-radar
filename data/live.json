@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-02T11:33:41+08:00",
+  "checkedAt": "2026-12-02T20:24:32+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.9788,
@@ -560,12 +560,12 @@
       "dividendStatus": "found"
     },
     "TW000T0759D2": {
-      "nav": 7.81,
-      "navDate": "2026-11-30",
+      "nav": 7.77,
+      "navDate": "2026-12-01",
       "navSource": "投信投顧公會境內基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 1,
       "navMessage": "",
       "dividends": [
         {
@@ -586,6 +586,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-01",
+          "nav": 7.77,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-11-30",
           "nav": 7.81,
@@ -625,12 +630,12 @@
       "dividendStatus": "found"
     },
     "TW000T1811K5": {
-      "nav": 8.75,
-      "navDate": "2026-11-30",
+      "nav": 8.79,
+      "navDate": "2026-12-01",
       "navSource": "投信投顧公會境內基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 1,
       "navMessage": "",
       "dividends": [
         {
@@ -655,6 +660,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-01",
+          "nav": 8.79,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-11-30",
           "nav": 8.75,
@@ -697,6 +707,16 @@
       "navDelayedDays": 1,
       "navMessage": "",
       "dividends": [
+        {
+          "exDate": "2026-11-30",
+          "payDate": "2026-12-03",
+          "perUnit": 0.8322,
+          "preExNav": 66.04,
+          "preExNavDate": "2026-11-27",
+          "preExNavSource": "政府開放資料：同級別除息前一淨值日",
+          "preExNavSourceUrl": "https://data.gov.tw/dataset/11641",
+          "preExNavOrigin": "open-data"
+        },
         {
           "exDate": "2026-10-30",
           "payDate": "2026-11-04",
@@ -1071,6 +1091,20 @@
       "navMessage": "",
       "dividends": [
         {
+          "exDate": "2026-12-01",
+          "payDate": "",
+          "perUnit": 0.0919,
+          "dividendSource": "MoneyDJ 同級別公開配息紀錄（參考）",
+          "reportedAnnualRate": 10.0,
+          "reportedAnnualSource": "MoneyDJ 公開年化配息率（參考）",
+          "reportedAnnualSourceUrl": "https://m.moneydj.com/B5.aspx?a=FTZA67",
+          "preExNav": 11.03,
+          "preExNavDate": "2026-11-30",
+          "preExNavSource": "政府開放資料：同級別除息前一淨值日",
+          "preExNavSourceUrl": "https://data.gov.tw/dataset/11641",
+          "preExNavOrigin": "open-data"
+        },
+        {
           "exDate": "2026-11-02",
           "payDate": "",
           "perUnit": 0.096,
@@ -1278,7 +1312,8 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "found"
+      "dividendStatus": "found",
+      "dividendMessage": "部分配息資料來自 MoneyDJ 同級別公開紀錄（參考）；發放日未提供時不推定"
     },
     "LU2110300469": {
       "nav": 6.6948,
@@ -1295,9 +1330,9 @@
           "perUnit": 0.051,
           "preExNav": 6.6948,
           "preExNavDate": "2026-11-30",
-          "preExNavOrigin": "open-data",
           "preExNavSource": "政府開放資料：同級別除息前一淨值日",
-          "preExNavSourceUrl": "https://data.gov.tw/dataset/11641"
+          "preExNavSourceUrl": "https://data.gov.tw/dataset/11641",
+          "preExNavOrigin": "open-data"
         },
         {
           "exDate": "2026-11-02",
@@ -1401,17 +1436,17 @@
     "overseas_info": {
       "ok": true,
       "message": "",
-      "rows": 5303
+      "rows": 5304
     },
     "overseas_dividends": {
       "ok": true,
       "message": "",
-      "rows": 8775
+      "rows": 9143
     },
     "local_nav": {
       "ok": true,
       "message": "",
-      "rows": 4498
+      "rows": 4505
     },
     "local_dividends": {
       "ok": true,
@@ -1425,7 +1460,7 @@
     },
     "dividend_yield": {
       "ok": true,
-      "rows": 206,
+      "rows": 208,
       "message": "同級別歷史淨值與公開年化配息率，缺資料不以最新淨值代替"
     }
   },
@@ -1473,12 +1508,12 @@
     },
     "TW000T0759D2": {
       "ok": true,
-      "navDate": "2026-11-30",
+      "navDate": "2026-12-01",
       "url": "https://m.moneydj.com/a1.aspx?a=ACCP138"
     },
     "TW000T1811K5": {
       "ok": true,
-      "navDate": "2026-11-30",
+      "navDate": "2026-12-01",
       "url": "https://m.moneydj.com/a1.aspx?a=ACTI71"
     },
     "LU2859284783": {
