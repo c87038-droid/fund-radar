@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-02T20:24:32+08:00",
+  "checkedAt": "2026-12-03T01:16:15+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.9788,
@@ -8,7 +8,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=TLZ64",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -124,7 +124,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=PIZC5",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -245,7 +245,7 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -351,7 +351,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=JFZN3",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -467,7 +467,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=TLZF9",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -565,7 +565,7 @@
       "navSource": "投信投顧公會境內基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -635,7 +635,7 @@
       "navSource": "投信投顧公會境內基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -704,7 +704,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=ALBT8",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -830,7 +830,7 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=PYZW3",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -1087,21 +1087,20 @@
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=FTZA67",
       "navStatus": "found",
-      "navDelayedDays": 1,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
           "exDate": "2026-12-01",
           "payDate": "",
           "perUnit": 0.0919,
-          "dividendSource": "MoneyDJ 同級別公開配息紀錄（參考）",
-          "reportedAnnualRate": 10.0,
-          "reportedAnnualSource": "MoneyDJ 公開年化配息率（參考）",
-          "reportedAnnualSourceUrl": "https://m.moneydj.com/B5.aspx?a=FTZA67",
           "preExNav": 11.03,
           "preExNavDate": "2026-11-30",
           "preExNavSource": "政府開放資料：同級別除息前一淨值日",
           "preExNavSourceUrl": "https://data.gov.tw/dataset/11641",
+          "reportedAnnualRate": 10.0,
+          "reportedAnnualSource": "MoneyDJ 公開年化配息率（參考）",
+          "reportedAnnualSourceUrl": "https://m.moneydj.com/B5.aspx?a=FTZA67",
           "preExNavOrigin": "open-data"
         },
         {
@@ -1312,8 +1311,7 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "found",
-      "dividendMessage": "部分配息資料來自 MoneyDJ 同級別公開紀錄（參考）；發放日未提供時不推定"
+      "dividendStatus": "found"
     },
     "LU2110300469": {
       "nav": 6.6948,
@@ -1321,7 +1319,7 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -1441,7 +1439,7 @@
     "overseas_dividends": {
       "ok": true,
       "message": "",
-      "rows": 9143
+      "rows": 9137
     },
     "local_nav": {
       "ok": true,
