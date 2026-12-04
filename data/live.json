@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-04T11:11:14+08:00",
+  "checkedAt": "2026-12-04T19:15:34+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.9725,
@@ -620,12 +620,12 @@
       "dividendStatus": "found"
     },
     "TW000T0759D2": {
-      "nav": 7.77,
-      "navDate": "2026-12-02",
-      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
-      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACCP138",
+      "nav": 7.79,
+      "navDate": "2026-12-03",
+      "navSource": "投信投顧公會境內基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 1,
       "navMessage": "",
       "dividends": [
         {
@@ -646,6 +646,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-03",
+          "nav": 7.79,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-02",
           "nav": 7.77,
@@ -692,15 +697,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "TW000T1811K5": {
-      "nav": 8.8,
-      "navDate": "2026-12-02",
-      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
-      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACTI71",
+      "nav": 8.81,
+      "navDate": "2026-12-03",
+      "navSource": "投信投顧公會境內基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 1,
       "navMessage": "",
       "dividends": [
         {
@@ -725,6 +730,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-03",
+          "nav": 8.81,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-02",
           "nav": 8.8,
@@ -766,7 +776,7 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU2859284783": {
       "nav": 66.91,
@@ -1552,17 +1562,17 @@
     "overseas_dividends": {
       "ok": true,
       "message": "",
-      "rows": 9315
+      "rows": 9365
     },
     "local_nav": {
-      "ok": false,
-      "message": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-      "rows": 0
+      "ok": true,
+      "message": "",
+      "rows": 4504
     },
     "local_dividends": {
-      "ok": false,
-      "message": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-      "rows": 0
+      "ok": true,
+      "message": "",
+      "rows": 1605
     },
     "nav_backup": {
       "ok": true,
@@ -1619,12 +1629,12 @@
     },
     "TW000T0759D2": {
       "ok": true,
-      "navDate": "2026-12-02",
+      "navDate": "2026-12-03",
       "url": "https://m.moneydj.com/a1.aspx?a=ACCP138"
     },
     "TW000T1811K5": {
       "ok": true,
-      "navDate": "2026-12-02",
+      "navDate": "2026-12-03",
       "url": "https://m.moneydj.com/a1.aspx?a=ACTI71"
     },
     "LU2859284783": {
