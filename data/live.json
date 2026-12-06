@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-06T00:00:54+08:00",
+  "checkedAt": "2026-12-06T10:24:15+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.9474,
@@ -647,8 +647,8 @@
     "TW000T0759D2": {
       "nav": 7.79,
       "navDate": "2026-12-03",
-      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
-      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACCP138",
+      "navSource": "投信投顧公會境內基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
       "navDelayedDays": 3,
       "navMessage": "",
@@ -727,8 +727,8 @@
     "TW000T1811K5": {
       "nav": 8.81,
       "navDate": "2026-12-03",
-      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
-      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACTI71",
+      "navSource": "投信投顧公會境內基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
       "navDelayedDays": 3,
       "navMessage": "",
@@ -1607,12 +1607,12 @@
     "overseas_dividends": {
       "ok": true,
       "message": "",
-      "rows": 9397
+      "rows": 9351
     },
     "local_nav": {
       "ok": true,
       "message": "",
-      "rows": 37
+      "rows": 4504
     },
     "local_dividends": {
       "ok": true,
