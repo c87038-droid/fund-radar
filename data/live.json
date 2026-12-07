@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-07T10:29:00+08:00",
+  "checkedAt": "2026-12-07T19:23:34+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.9474,
@@ -294,9 +294,9 @@
           "perUnit": 15.7,
           "preExNav": 708.48,
           "preExNavDate": "2026-12-01",
-          "preExNavOrigin": "open-data",
           "preExNavSource": "政府開放資料：同級別除息前一淨值日",
-          "preExNavSourceUrl": "https://data.gov.tw/dataset/11641"
+          "preExNavSourceUrl": "https://data.gov.tw/dataset/11641",
+          "preExNavOrigin": "open-data"
         },
         {
           "exDate": "2026-11-03",
@@ -655,13 +655,13 @@
       "dividendStatus": "found"
     },
     "TW000T0759D2": {
-      "nav": 7.79,
-      "navDate": "2026-12-03",
+      "nav": 7.75,
+      "navDate": "2026-12-04",
       "navSource": "投信投顧公會境內基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 4,
-      "navMessage": "淨值已落後 4 天，請核對基金公司",
+      "navDelayedDays": 3,
+      "navMessage": "",
       "dividends": [
         {
           "exDate": "2026-10-01",
@@ -681,6 +681,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-04",
+          "nav": 7.75,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-03",
           "nav": 7.79,
@@ -737,8 +742,8 @@
     "TW000T1811K5": {
       "nav": 8.81,
       "navDate": "2026-12-03",
-      "navSource": "投信投顧公會境內基金公開資料",
-      "navSourceUrl": "",
+      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
+      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACTI71",
       "navStatus": "found",
       "navDelayedDays": 4,
       "navMessage": "淨值已落後 4 天，請核對基金公司",
@@ -1617,12 +1622,12 @@
     "overseas_dividends": {
       "ok": true,
       "message": "",
-      "rows": 9529
+      "rows": 9548
     },
     "local_nav": {
       "ok": true,
       "message": "",
-      "rows": 4504
+      "rows": 4168
     },
     "local_dividends": {
       "ok": true,
@@ -1684,7 +1689,7 @@
     },
     "TW000T0759D2": {
       "ok": true,
-      "navDate": "2026-12-03",
+      "navDate": "2026-12-04",
       "url": "https://m.moneydj.com/a1.aspx?a=ACCP138"
     },
     "TW000T1811K5": {
