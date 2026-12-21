@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-20T23:46:05+08:00",
+  "checkedAt": "2026-12-21T15:19:20+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.8442,
       "navDate": "2026-12-18",
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=TLZ64",
-      "navStatus": "found",
-      "navDelayedDays": 2,
+      "navStatus": "cached",
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -201,8 +201,8 @@
       "navDate": "2026-12-18",
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=PIZC5",
-      "navStatus": "found",
-      "navDelayedDays": 2,
+      "navStatus": "cached",
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -401,8 +401,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-02",
@@ -577,10 +577,10 @@
       "dividendStatus": "found"
     },
     "LU2347655073": {
-      "nav": 69.17,
-      "navDate": "2026-12-17",
-      "navSource": "集保境外基金公開資料",
-      "navSourceUrl": "",
+      "nav": 69.56,
+      "navDate": "2026-12-18",
+      "navSource": "臺灣企銀基金資訊（嘉實資料）",
+      "navSourceUrl": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
       "navStatus": "found",
       "navDelayedDays": 3,
       "navMessage": "",
@@ -775,8 +775,8 @@
       "navDate": "2026-12-18",
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=TLZF9",
-      "navStatus": "found",
-      "navDelayedDays": 2,
+      "navStatus": "cached",
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -946,11 +946,11 @@
     "TW000T0759D2": {
       "nav": 7.64,
       "navDate": "2026-12-17",
-      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
-      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACCP138",
+      "navSource": "投信投顧公會境內基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-11-02",
@@ -1079,16 +1079,16 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "TW000T1811K5": {
       "nav": 8.64,
       "navDate": "2026-12-17",
-      "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
-      "navSourceUrl": "https://m.moneydj.com/a1.aspx?a=ACTI71",
+      "navSource": "投信投顧公會境內基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-11-30",
@@ -1221,15 +1221,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU2859284783": {
       "nav": 67.05,
       "navDate": "2026-12-18",
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=ALBT8",
-      "navStatus": "found",
-      "navDelayedDays": 2,
+      "navStatus": "cached",
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -1423,8 +1423,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-16",
@@ -1754,8 +1754,8 @@
       "navDate": "2026-12-18",
       "navSource": "MoneyDJ 基金專頁（備援，非基金公司官方）",
       "navSourceUrl": "https://m.moneydj.com/b1.aspx?a=FTZA67",
-      "navStatus": "found",
-      "navDelayedDays": 2,
+      "navStatus": "cached",
+      "navDelayedDays": 3,
       "navMessage": "",
       "dividends": [
         {
@@ -2052,8 +2052,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-01",
@@ -2240,96 +2240,95 @@
       "rows": 9732
     },
     "local_nav": {
-      "ok": false,
-      "message": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-      "rows": 0
+      "ok": true,
+      "message": "",
+      "rows": 4507
     },
     "local_dividends": {
-      "ok": false,
-      "message": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-      "rows": 0
+      "ok": true,
+      "message": "",
+      "rows": 1587
     },
     "nav_backup": {
       "ok": true,
-      "rows": 9,
-      "message": "基金備援成功 9/9 檔；依各基金淨值日期選用"
+      "rows": 1,
+      "message": "基金備援成功 1/9 檔；依各基金淨值日期選用"
     },
     "dividend_yield": {
-      "ok": true,
-      "rows": 210,
+      "ok": false,
+      "rows": 0,
       "message": "同級別歷史淨值與公開年化配息率，缺資料不以最新淨值代替"
     }
   },
   "navBackupDetails": {
     "LU0820561818": {
-      "ok": true,
-      "navDate": "2026-12-18",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/b1.aspx?a=TLZ64"
     },
     "LU2023250330": {
-      "ok": true,
-      "navDate": "2026-12-18",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/b1.aspx?a=TLZF9"
     },
     "LU2347655073": {
       "ok": true,
-      "navDate": "2026-12-17",
-      "url": "https://m.moneydj.com/b1.aspx?a=JFZN3",
+      "navDate": "2026-12-18",
+      "url": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
       "checks": [
         {
-          "ok": true,
+          "ok": false,
           "url": "https://m.moneydj.com/b1.aspx?a=JFZN3",
-          "nav": 69.17,
-          "navDate": "2026-12-17"
+          "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期"
         },
         {
           "ok": true,
           "url": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
-          "nav": 69.17,
-          "navDate": "2026-12-17"
+          "nav": 69.56,
+          "navDate": "2026-12-18"
         },
         {
           "ok": true,
           "url": "https://newfund.tw.dbs.com/mobile/b1.aspx?a=JFZN3",
-          "nav": 69.17,
-          "navDate": "2026-12-17"
+          "nav": 69.56,
+          "navDate": "2026-12-18"
         },
         {
           "ok": true,
           "url": "https://fund.hncb.com.tw/w/wb/wb02.djhtm?a=JFZN3-01I3",
-          "nav": 69.17,
-          "navDate": "2026-12-17"
+          "nav": 69.56,
+          "navDate": "2026-12-18"
         }
       ]
     },
     "TW000T0759D2": {
-      "ok": true,
-      "navDate": "2026-12-17",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/a1.aspx?a=ACCP138"
     },
     "TW000T1811K5": {
-      "ok": true,
-      "navDate": "2026-12-17",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/a1.aspx?a=ACTI71"
     },
     "LU2859284783": {
-      "ok": true,
-      "navDate": "2026-12-18",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/b1.aspx?a=ALBT8"
     },
     "LU1883841964": {
-      "ok": true,
-      "navDate": "2026-12-18",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/b1.aspx?a=PIZC5"
     },
     "LU1900986214": {
-      "ok": true,
-      "navDate": "2026-12-17",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/b1.aspx?a=PYZW3"
     },
     "LU3047255321": {
-      "ok": true,
-      "navDate": "2026-12-18",
+      "ok": false,
+      "error": "ValueError: 備援頁面找不到明確的最新淨值、幣別及日期",
       "url": "https://m.moneydj.com/b1.aspx?a=FTZA67"
     }
   }
