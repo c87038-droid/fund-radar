@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-24T01:23:14+08:00",
+  "checkedAt": "2026-12-24T15:29:25+08:00",
   "funds": {
     "LU0820561818": {
-      "nav": 7.9104,
-      "navDate": "2026-12-21",
+      "nav": 7.8984,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -78,6 +78,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-22",
+          "nav": 7.8984,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-21",
           "nav": 7.9104,
@@ -207,12 +212,12 @@
       "dividendStatus": "found"
     },
     "LU1883841964": {
-      "nav": 304.33,
-      "navDate": "2026-12-21",
+      "nav": 303.96,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -282,6 +287,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-22",
+          "nav": 303.96,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-21",
           "nav": 304.33,
@@ -416,12 +426,12 @@
       "dividendStatus": "found"
     },
     "LU1075101847": {
-      "nav": 694.73,
-      "navDate": "2026-12-21",
+      "nav": 695.24,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -473,6 +483,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-22",
+          "nav": 695.24,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-21",
           "nav": 694.73,
@@ -607,12 +622,12 @@
       "dividendStatus": "found"
     },
     "LU2347655073": {
-      "nav": 69.9,
-      "navDate": "2026-12-22",
+      "nav": 70.11,
+      "navDate": "2026-12-23",
       "navSource": "臺灣企銀基金資訊（嘉實資料）",
       "navSourceUrl": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
       "navStatus": "found",
-      "navDelayedDays": 2,
+      "navDelayedDays": 1,
       "navMessage": "",
       "dividends": [
         {
@@ -682,6 +697,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-22",
+          "nav": 69.9,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-21",
           "nav": 69.94,
@@ -811,12 +831,12 @@
       "dividendStatus": "found"
     },
     "LU2023250330": {
-      "nav": 8.0087,
-      "navDate": "2026-12-21",
+      "nav": 7.9965,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -865,6 +885,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-22",
+          "nav": 7.9965,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-21",
           "nav": 8.0087,
@@ -1304,12 +1329,12 @@
       "dividendStatus": "found"
     },
     "LU2859284783": {
-      "nav": 67.5,
-      "navDate": "2026-12-21",
+      "nav": 66.8,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -1379,6 +1404,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-22",
+          "nav": 66.8,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-21",
           "nav": 67.5,
@@ -1508,12 +1538,12 @@
       "dividendStatus": "found"
     },
     "LU1900986214": {
-      "nav": 128.5634,
-      "navDate": "2026-12-21",
+      "nav": 128.1102,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -1717,6 +1747,11 @@
       ],
       "navHistory": [
         {
+          "navDate": "2026-12-22",
+          "nav": 128.1102,
+          "dataOrigin": "open-data"
+        },
+        {
           "navDate": "2026-12-21",
           "nav": 128.5634,
           "dataOrigin": "open-data"
@@ -1850,12 +1885,12 @@
       "dividendStatus": "found"
     },
     "LU3047255321": {
-      "nav": 10.98,
-      "navDate": "2026-12-21",
+      "nav": 10.94,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -2024,6 +2059,11 @@
       ],
       "navHistory": [
         {
+          "navDate": "2026-12-22",
+          "nav": 10.94,
+          "dataOrigin": "open-data"
+        },
+        {
           "navDate": "2026-12-21",
           "nav": 10.98,
           "dataOrigin": "open-data"
@@ -2157,12 +2197,12 @@
       "dividendStatus": "found"
     },
     "LU2110300469": {
-      "nav": 6.6485,
-      "navDate": "2026-12-21",
+      "nav": 6.6432,
+      "navDate": "2026-12-22",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -2214,6 +2254,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-22",
+          "nav": 6.6432,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-21",
           "nav": 6.6485,
@@ -2347,7 +2392,7 @@
     "overseas_nav": {
       "ok": true,
       "message": "",
-      "rows": 23716
+      "rows": 23729
     },
     "overseas_info": {
       "ok": true,
@@ -2362,7 +2407,7 @@
     "local_nav": {
       "ok": true,
       "message": "",
-      "rows": 4502
+      "rows": 4503
     },
     "local_dividends": {
       "ok": true,
@@ -2393,7 +2438,7 @@
     },
     "LU2347655073": {
       "ok": true,
-      "navDate": "2026-12-22",
+      "navDate": "2026-12-23",
       "url": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
       "checks": [
         {
@@ -2404,20 +2449,20 @@
         {
           "ok": true,
           "url": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
-          "nav": 69.9,
-          "navDate": "2026-12-22"
+          "nav": 70.11,
+          "navDate": "2026-12-23"
         },
         {
           "ok": true,
           "url": "https://newfund.tw.dbs.com/mobile/b1.aspx?a=JFZN3",
-          "nav": 69.9,
-          "navDate": "2026-12-22"
+          "nav": 70.11,
+          "navDate": "2026-12-23"
         },
         {
           "ok": true,
           "url": "https://fund.hncb.com.tw/w/wb/wb02.djhtm?a=JFZN3-01I3",
-          "nav": 69.9,
-          "navDate": "2026-12-22"
+          "nav": 70.11,
+          "navDate": "2026-12-23"
         }
       ]
     },
