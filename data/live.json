@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-25T01:24:55+08:00",
+  "checkedAt": "2026-12-25T15:43:23+08:00",
   "funds": {
     "LU0820561818": {
-      "nav": 7.8984,
-      "navDate": "2026-12-22",
+      "nav": 7.9198,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -78,6 +78,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-23",
+          "nav": 7.9198,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-22",
           "nav": 7.8984,
@@ -209,15 +214,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU1883841964": {
-      "nav": 303.96,
-      "navDate": "2026-12-22",
+      "nav": 304.0,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -287,6 +292,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-23",
+          "nav": 304.0,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-22",
           "nav": 303.96,
@@ -423,15 +433,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU1075101847": {
-      "nav": 695.24,
-      "navDate": "2026-12-22",
+      "nav": 695.84,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -483,6 +493,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-23",
+          "nav": 695.84,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-22",
           "nav": 695.24,
@@ -619,13 +634,13 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU2347655073": {
       "nav": 70.11,
       "navDate": "2026-12-23",
-      "navSource": "臺灣企銀基金資訊（嘉實資料）",
-      "navSourceUrl": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
+      "navSource": "集保境外基金公開資料",
+      "navSourceUrl": "",
       "navStatus": "found",
       "navDelayedDays": 2,
       "navMessage": "",
@@ -697,6 +712,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-23",
+          "nav": 70.11,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-22",
           "nav": 69.9,
@@ -828,15 +848,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU2023250330": {
-      "nav": 7.9965,
-      "navDate": "2026-12-22",
+      "nav": 8.0182,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -885,6 +905,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-23",
+          "nav": 8.0182,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-22",
           "nav": 7.9965,
@@ -1016,7 +1041,7 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "TW000T0759D2": {
       "nav": 7.74,
@@ -1339,12 +1364,12 @@
       "dividendStatus": "found"
     },
     "LU2859284783": {
-      "nav": 66.8,
-      "navDate": "2026-12-22",
+      "nav": 67.49,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -1414,6 +1439,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-23",
+          "nav": 67.49,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-22",
           "nav": 66.8,
@@ -1545,15 +1575,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU1900986214": {
-      "nav": 128.1102,
-      "navDate": "2026-12-22",
+      "nav": 128.0846,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -1757,6 +1787,11 @@
       ],
       "navHistory": [
         {
+          "navDate": "2026-12-23",
+          "nav": 128.0846,
+          "dataOrigin": "open-data"
+        },
+        {
           "navDate": "2026-12-22",
           "nav": 128.1102,
           "dataOrigin": "open-data"
@@ -1892,15 +1927,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU3047255321": {
-      "nav": 10.94,
-      "navDate": "2026-12-22",
+      "nav": 10.98,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -2069,6 +2104,11 @@
       ],
       "navHistory": [
         {
+          "navDate": "2026-12-23",
+          "nav": 10.98,
+          "dataOrigin": "open-data"
+        },
+        {
           "navDate": "2026-12-22",
           "nav": 10.94,
           "dataOrigin": "open-data"
@@ -2204,15 +2244,15 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     },
     "LU2110300469": {
-      "nav": 6.6432,
-      "navDate": "2026-12-22",
+      "nav": 6.6417,
+      "navDate": "2026-12-23",
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "cached",
-      "navDelayedDays": 3,
+      "navStatus": "found",
+      "navDelayedDays": 2,
       "navMessage": "",
       "dividends": [
         {
@@ -2264,6 +2304,11 @@
         }
       ],
       "navHistory": [
+        {
+          "navDate": "2026-12-23",
+          "nav": 6.6417,
+          "dataOrigin": "open-data"
+        },
         {
           "navDate": "2026-12-22",
           "nav": 6.6432,
@@ -2395,24 +2440,24 @@
           "dataOrigin": "open-data"
         }
       ],
-      "dividendStatus": "cached"
+      "dividendStatus": "found"
     }
   },
   "sources": {
     "overseas_nav": {
-      "ok": false,
-      "message": "URLError: <urlopen error timed out>",
-      "rows": 0
+      "ok": true,
+      "message": "",
+      "rows": 23788
     },
     "overseas_info": {
-      "ok": false,
-      "message": "URLError: <urlopen error timed out>",
-      "rows": 0
+      "ok": true,
+      "message": "",
+      "rows": 5300
     },
     "overseas_dividends": {
-      "ok": false,
-      "message": "URLError: <urlopen error timed out>",
-      "rows": 0
+      "ok": true,
+      "message": "",
+      "rows": 9583
     },
     "local_nav": {
       "ok": true,
@@ -2463,10 +2508,9 @@
           "navDate": "2026-12-23"
         },
         {
-          "ok": true,
+          "ok": false,
           "url": "https://newfund.tw.dbs.com/mobile/b1.aspx?a=JFZN3",
-          "nav": 70.11,
-          "navDate": "2026-12-23"
+          "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
         },
         {
           "ok": true,
