@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-26T15:20:36+08:00",
+  "checkedAt": "2026-12-27T00:29:18+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.9198,
@@ -8,8 +8,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-15",
@@ -222,8 +222,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-01",
@@ -441,8 +441,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-02",
@@ -642,8 +642,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-08",
@@ -856,8 +856,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-15",
@@ -1048,9 +1048,9 @@
       "navDate": "2026-12-23",
       "navSource": "投信投顧公會境內基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navStatus": "cached",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-11-02",
@@ -1206,9 +1206,9 @@
       "navDate": "2026-12-23",
       "navSource": "投信投顧公會境內基金公開資料",
       "navSourceUrl": "",
-      "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navStatus": "cached",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-11-30",
@@ -1369,8 +1369,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-11-30",
@@ -1583,8 +1583,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-16",
@@ -1935,8 +1935,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-01",
@@ -2252,8 +2252,8 @@
       "navSource": "集保境外基金公開資料",
       "navSourceUrl": "",
       "navStatus": "found",
-      "navDelayedDays": 3,
-      "navMessage": "",
+      "navDelayedDays": 4,
+      "navMessage": "淨值已落後 4 天，請核對基金公司",
       "dividends": [
         {
           "exDate": "2026-12-01",
@@ -2457,12 +2457,12 @@
     "overseas_dividends": {
       "ok": true,
       "message": "",
-      "rows": 9583
+      "rows": 9114
     },
     "local_nav": {
       "ok": true,
       "message": "",
-      "rows": 4503
+      "rows": 34
     },
     "local_dividends": {
       "ok": true,
