@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-29T04:52:07+08:00",
+  "checkedAt": "2026-12-29T16:24:25+08:00",
   "funds": {
     "LU0820561818": {
       "nav": 7.9198,
@@ -642,13 +642,13 @@
       "dividendStatus": "found"
     },
     "LU2347655073": {
-      "nav": 70.11,
-      "navDate": "2026-12-23",
-      "navSource": "集保境外基金公開資料",
-      "navSourceUrl": "",
+      "nav": 70.42,
+      "navDate": "2026-12-28",
+      "navSource": "臺灣企銀基金資訊（嘉實資料）",
+      "navSourceUrl": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
       "navStatus": "found",
-      "navDelayedDays": 6,
-      "navMessage": "淨值已落後 6 天，請核對基金公司",
+      "navDelayedDays": 1,
+      "navMessage": "",
       "dividends": [
         {
           "exDate": "2026-12-08",
@@ -2518,7 +2518,7 @@
     },
     "LU2347655073": {
       "ok": true,
-      "navDate": "2026-12-23",
+      "navDate": "2026-12-28",
       "url": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
       "checks": [
         {
@@ -2529,20 +2529,20 @@
         {
           "ok": true,
           "url": "https://tbb.moneydj.com/mobile/b1.aspx?a=JFZN3-01G1",
-          "nav": 70.11,
-          "navDate": "2026-12-23"
+          "nav": 70.42,
+          "navDate": "2026-12-28"
         },
         {
           "ok": true,
           "url": "https://newfund.tw.dbs.com/mobile/b1.aspx?a=JFZN3",
-          "nav": 70.11,
-          "navDate": "2026-12-23"
+          "nav": 70.42,
+          "navDate": "2026-12-28"
         },
         {
           "ok": true,
           "url": "https://fund.hncb.com.tw/w/wb/wb02.djhtm?a=JFZN3-01I3",
-          "nav": 70.11,
-          "navDate": "2026-12-23"
+          "nav": 70.42,
+          "navDate": "2026-12-28"
         }
       ]
     },
